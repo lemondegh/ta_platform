@@ -1,0 +1,45 @@
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node / Next.js (Frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+frontend/.env*.local
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Python / FastAPI (Backend)
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/**/*.pyd
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.env
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Databases & Local state
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+
+# Trained ML Models (Keep the directory with .gitkeep, ignore model outputs)
+backend/ml/models/*
+!backend/ml/models/.gitkeep

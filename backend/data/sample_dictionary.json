@@ -1,0 +1,135 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "제품 품질",
+      "parent_id": null,
+      "sort_order": 1,
+      "children": [
+        {"id": 2, "name": "내구성", "parent_id": 1, "sort_order": 1},
+        {"id": 3, "name": "디자인", "parent_id": 1, "sort_order": 2},
+        {"id": 4, "name": "기능성", "parent_id": 1, "sort_order": 3}
+      ]
+    },
+    {
+      "id": 5,
+      "name": "고객 서비스",
+      "parent_id": null,
+      "sort_order": 2,
+      "children": [
+        {"id": 6, "name": "응대 태도", "parent_id": 5, "sort_order": 1},
+        {"id": 7, "name": "처리 속도", "parent_id": 5, "sort_order": 2},
+        {"id": 8, "name": "문제 해결", "parent_id": 5, "sort_order": 3}
+      ]
+    },
+    {
+      "id": 9,
+      "name": "배송/물류",
+      "parent_id": null,
+      "sort_order": 3,
+      "children": [
+        {"id": 10, "name": "배송 속도", "parent_id": 9, "sort_order": 1},
+        {"id": 11, "name": "포장 상태", "parent_id": 9, "sort_order": 2},
+        {"id": 12, "name": "배송 추적", "parent_id": 9, "sort_order": 3}
+      ]
+    },
+    {
+      "id": 13,
+      "name": "가격/가치",
+      "parent_id": null,
+      "sort_order": 4,
+      "children": [
+        {"id": 14, "name": "가격 적정성", "parent_id": 13, "sort_order": 1},
+        {"id": 15, "name": "가성비", "parent_id": 13, "sort_order": 2},
+        {"id": 16, "name": "할인/프로모션", "parent_id": 13, "sort_order": 3}
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "category_id": 2,
+      "primary_term": "내구성",
+      "synonyms": ["튼튼함", "견고함", "오래가다", "수명", "내구도"],
+      "weight": 1.5,
+      "is_active": true
+    },
+    {
+      "category_id": 3,
+      "primary_term": "디자인",
+      "synonyms": ["외관", "외형", "생김새", "모양", "색상", "색깔", "컬러"],
+      "weight": 1.2,
+      "is_active": true
+    },
+    {
+      "category_id": 4,
+      "primary_term": "기능",
+      "synonyms": ["성능", "작동", "기능성", "스펙", "사양"],
+      "weight": 1.5,
+      "is_active": true
+    },
+    {
+      "category_id": 6,
+      "primary_term": "친절",
+      "synonyms": ["친절하다", "상냥하다", "정중하다", "응대", "매너"],
+      "weight": 1.0,
+      "is_active": true
+    },
+    {
+      "category_id": 7,
+      "primary_term": "처리속도",
+      "synonyms": ["빠르다", "느리다", "신속", "지연", "대기시간"],
+      "weight": 1.3,
+      "is_active": true
+    },
+    {
+      "category_id": 8,
+      "primary_term": "문제해결",
+      "synonyms": ["해결", "교환", "환불", "반품", "보상", "수리", "AS"],
+      "weight": 1.5,
+      "is_active": true
+    },
+    {
+      "category_id": 10,
+      "primary_term": "배송",
+      "synonyms": ["택배", "발송", "배달", "도착", "수령"],
+      "weight": 1.3,
+      "is_active": true
+    },
+    {
+      "category_id": 11,
+      "primary_term": "포장",
+      "synonyms": ["패키징", "박스", "완충재", "에어캡", "뽁뽁이"],
+      "weight": 1.0,
+      "is_active": true
+    },
+    {
+      "category_id": 14,
+      "primary_term": "가격",
+      "synonyms": ["가격대", "비용", "금액", "값", "단가"],
+      "weight": 1.2,
+      "is_active": true
+    },
+    {
+      "category_id": 15,
+      "primary_term": "가성비",
+      "synonyms": ["가격대비", "가격 대비 성능", "합리적", "저렴", "비싸다"],
+      "weight": 1.4,
+      "is_active": true
+    },
+    {
+      "category_id": 16,
+      "primary_term": "할인",
+      "synonyms": ["세일", "프로모션", "쿠폰", "적립", "혜택", "이벤트"],
+      "weight": 1.0,
+      "is_active": true
+    }
+  ],
+  "stopwords": [
+    "이", "그", "저", "것", "수", "들", "등", "및",
+    "의", "가", "을", "를", "에", "와", "과", "도",
+    "는", "은", "로", "으로", "에서", "부터", "까지",
+    "하다", "되다", "있다", "없다", "않다", "이다",
+    "그리고", "그러나", "하지만", "또는", "또한",
+    "때문", "위해", "통해", "대해", "관한"
+  ]
+}
